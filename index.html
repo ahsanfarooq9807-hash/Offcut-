@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OFFCUT | Contemporary clothing for men and women</title>
+  <meta name="description" content="OFFCUT is a contemporary clothing label for men and women: considered tailoring, outerwear, leather accessories and shoes. A fictional brand demo.">
+  <meta name="theme-color" content="#F5F1E9">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&amp;family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="wordmark" href="#home" aria-label="OFFCUT home">OFFCUT</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-toggle__label">Menu</span>
+        <span class="menu-toggle__bars" aria-hidden="true"></span>
+      </button>
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <ul class="nav__list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#new-arrivals" data-filter-link="men">Men</a></li>
+          <li><a href="#new-arrivals" data-filter-link="women">Women</a></li>
+          <li><a href="#collections">Collections</a></li>
+          <li><a href="#story">Our Story</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a class="btn btn--outline btn--small" href="#contact" data-wa="Assalam o alaikum, I have a question about OFFCUT.">WhatsApp us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero__copy">
+        <p class="kicker kicker--rule">Winter collection 2026</p>
+        <h1 class="hero__title" id="hero-title">
+          <span>Cut with</span>
+          <span class="accent">quiet</span>
+          <span>conviction.</span>
+        </h1>
+        <p class="hero__text">Considered clothing for men and women: clean tailoring, generous coats and leather pieces made to be worn for years.</p>
+        <div class="actions">
+          <a class="btn btn--solid" href="#new-arrivals">View new arrivals</a>
+          <a class="btn btn--outline" href="#lookbook">Explore the lookbook</a>
+        </div>
+      </div>
+      <div class="media hero__media">
+          <img src="https://images.unsplash.com/photo-1619603364904-c0498317e145?auto=format&amp;fit=crop&amp;q=75&amp;w=1200&amp;h=1500"
+               srcset="https://images.unsplash.com/photo-1619603364904-c0498317e145?auto=format&amp;fit=crop&amp;q=75&amp;w=480&amp;h=600 480w, https://images.unsplash.com/photo-1619603364904-c0498317e145?auto=format&amp;fit=crop&amp;q=75&amp;w=800&amp;h=1000 800w, https://images.unsplash.com/photo-1619603364904-c0498317e145?auto=format&amp;fit=crop&amp;q=75&amp;w=1200&amp;h=1500 1200w, https://images.unsplash.com/photo-1619603364904-c0498317e145?auto=format&amp;fit=crop&amp;q=75&amp;w=1600&amp;h=2000 1600w"
+               sizes="(max-width: 900px) 100vw, 56vw" width="1200" height="1500"
+               alt="Man wearing a brown coat and black trousers" style="object-position: 50% 25%" fetchpriority="high">
+      </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="section container" id="categories" aria-labelledby="categories-title">
+      <div class="section__head">
+        <div>
+          <p class="kicker">Browse</p>
+          <h2 id="categories-title">Shop by category</h2>
+        </div>
+        <a class="text-link" href="#new-arrivals" data-filter-link="all">View all pieces</a>
+      </div>
+      <ul class="categories">
+        <li class="category reveal">
+          <a href="#new-arrivals" data-filter-link="men">
+            <span class="media category__media">
+              <img src="https://images.unsplash.com/photo-1617113930975-f9c7243ae527?auto=format&amp;fit=crop&amp;q=75&amp;w=1200&amp;h=1600"
+               srcset="https://images.unsplash.com/photo-1617113930975-f9c7243ae527?auto=format&amp;fit=crop&amp;q=75&amp;w=480&amp;h=640 480w, https://images.unsplash.com/photo-1617113930975-f9c7243ae527?auto=format&amp;fit=crop&amp;q=75&amp;w=800&amp;h=1067 800w, https://images.unsplash.com/photo-1617113930975-f9c7243ae527?auto=format&amp;fit=crop&amp;q=75&amp;w=1200&amp;h=1600 1200w, https://images.unsplash.com/photo-1617113930975-f9c7243ae527?auto=format&amp;fit=crop&amp;q=75&amp;w=1600&amp;h=2133 1600w"
+               sizes="(max-width: 900px) 50vw, 25vw" width="900" height="1200"
+               alt="Man in a black suit jacket and dress trousers" style="object-position: 50% 20%" loading="lazy" decoding="async">
+            </span>
+            <span class="category__name">Men</span>
+            <span class="category__note">Tailoring and outerwear</span>
+          </a>
+        </li>
+        <li class="category reveal">
+          <a href="#new-arrivals" data-filter-link="women">
+            <span class="media category__media">
+              <img src="https://images.unsplash.com/photo-1539533018447-63fcce2678e3?auto=format&amp;fit=crop&amp;q=75&amp;w=1200&amp;h=1600"
+               srcset="https://images.unsplash.com/photo-1539533018447-63fcce2678e3?auto=format&amp;fit=crop&amp;q=75&amp;w=480&amp;h=640 480w, https://images.unsplash.com/photo-1539533018447-63fcce2678e3?auto=format&amp;fit=crop&amp;q=75&amp;w=800&amp;h=1067 800w, https://images.unsplash.com/photo-1539533018447-63fcce2678e3?auto=format&amp;fit=crop&amp;q=75&amp;w=1200&amp;h=1600 1200w, https://images.unsplash.com/photo-1539533018447-63fcce2678e3?auto=format&amp;fit=crop&amp;q=75&amp;w=1600&amp;h=2133 1600w"
+               sizes="(max-width: 900px) 50vw, 25vw" width="900" height="1200"
+               alt="Woman wearing a brown notched-lapel coat" style="object-position: 50% 25%" loading="lazy" decoding="async">
+            </span>
+            <span class="category__name">Women</span>
+            <span class="category__note">Coats and soft structure</span>
+          </a>
+        </li>
+        <li class="category reveal">
+          <a href="#new-arrivals" data-filter-link="accessories">
+            <span class="media category__media">
+              <img src="https://images.unsplash.com/photo-1523779105320-d1cd346ff52b?auto=format&amp;fit=crop&amp;q=75&amp;w=1200&amp;h=1600"
+               srcset="https://images.unsplash.com/photo-1523779105320-d1cd346ff52b?auto=format&amp;fit=crop&amp;q=75&amp;w=480&amp;h=640 480w, https://images.unsplash.com/photo-1523779105320-d1cd346ff52b?auto=format&amp;fit=crop&amp;q=75&amp;w=800&amp;h=1067 800w, https://images.unsplash.com/photo-1523779105320-d1cd346ff52b?auto=format&amp;fit=crop&amp;q=75&amp;w=1200&amp;h=1600 1200w, https://images.unsplash.com/photo-1523779105320-d1cd346ff52b?auto=format&amp;fit=crop&amp;q=75&amp;w=1600&amp;h=2133 1600w"
+               sizes="(max-width: 900px) 50vw, 25vw" width="900" height="1200"
+               alt="Crossbody bag worn beside a white rock wall" style="object-position: 50% 50%" loading="lazy" decoding="async">
+            </span>
+            <span class="category__name">Accessories</span>
+            <span class="category__note">Bags and finishing pieces</span>
+          </a>
+        </li>
+        <li class="category reveal">
+          <a href="#new-arrivals" data-filter-link="shoes">
+            <span class="media category__media">
+              <img src="https://images.unsplash.com/photo-1576792741377-eb0f4f6d1a47?auto=format&amp;fit=crop&amp;q=75&amp;w=1200&amp;h=1600"
+               srcset="https://images.unsplash.com/photo-1576792741377-eb0f4f6d1a47?auto=format&amp;fit=crop&amp;q=75&amp;w=480&amp;h=640 480w, https://images.unsplash.com/photo-1576792741377-eb0f4f6d1a47?auto=format&amp;fit=crop&amp;q=75&amp;w=800&amp;h=1067 800w, https://images.unsplash.com/photo-1576792741377-eb0f4f6d1a47?auto=format&amp;fit=crop&amp;q=75&amp;w=1200&amp;h=1600 1200w, https://images.unsplash.com/photo-1576792741377-eb0f4f6d1a47?auto=format&amp;fit=crop&amp;q=75&amp;w=1600&amp;h=2133 1600w"
+               sizes="(max-width: 900px) 50vw, 25vw" width="900" height="1200"
+               alt="Brown suede penny loafers" style="object-position: 50% 55%" loading="lazy" decoding="async">
+            </span>
+            <span class="category__name">Shoes</span>
+            <span class="category__note">Loafers and leather</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- New arrivals -->
+    <section class="section section--cream" id="new-arrivals" aria-labelledby="arrivals-title">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <p class="kicker">Just in</p>
+            <h2 id="arrivals-title">New arrivals</h2>
+          </div>
+          <div class="filters" role="group" aria-label="Filter new arrivals">
+            <button type="button" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" data-filter="men" aria-pressed="false">Men</button>
+            <button type="button" data-filter="women" aria-pressed="false">Women</button>
+            <button type="button" data-filter="accessories" aria-pressed="false">Accessories</button>
+            <button type="button" data-filter="shoes" aria-pressed="false">Shoes</button>
+          </div>
+        </div>
+        <p class="sr-only" role="status" id="filter-status"></p>
+        <ul class="products">
+        <li class="product reveal" data-category="women">
+          <article>
+            <div class="media product__media">
+              <img src="https://images.unsplash.com/photo-1539533113208-f6df8cc8b543?auto=format&amp;fit=crop&amp;q=75&amp;w=1200&amp;h=1500"
+               srcset="https://images.unsplash.com/photo-1539533113208-f6df8cc8b543?auto=format&amp;fit=crop&amp;q=75&amp;w=480&amp;h=600 480w, https://images.unsplash.com/photo-1539533113208-f6df8cc8b543?auto=format&amp;fit=crop&amp;q=75&amp;w=800&amp;h=1000 800w, https://images.unsplash.com/photo-1539533113208-f6df8cc8b543?auto=format&amp;fit=crop&amp;q=75&amp;w=1200&amp;h=1500 1200w, https://images.unsplash.com/photo-1539533113208-f6df8cc8b543?auto=format&amp;fit=crop&amp;q=75&amp;w=1600&amp;h=2000 1600w"
+               sizes="(max-width: 700px) 50vw, 33vw" width="1200" height="1500"
+               alt="Woman in a brown single-breasted coat by a grey brick wall" style="object-position: 50% 25%" loading="lazy" decoding="async">
+            </div>
+            <div class="product__info">
+              <h3 class="product__name">Noor Single-Breasted Coat</h3>
+              <p class="product__category">Women</p>
+              <p class="product__price">PKR 34,500</p>
+            </div>
+            <a class="text-link" href="#contact" data-wa="Assalam o alaikum, I would like to know more about the Noor Single-Breasted Coat.">Enquire<span class="sr-only"> about the Noor Single-Breasted Coat on WhatsApp</span></a>
+          </article>
+        </li>
+        <li class="product reveal" data-category="men">
+          <article>
+            <div class="media product__media">
+              <img src="https://images.unsplash.com/photo-1776843370483-4f793bc14739?auto=format&amp;fit=crop&amp;q=75&amp;w=1200&amp;h=1500"
+               srcset="https://images.unsplash.com/photo-1776843370483-4f793bc14739?auto=format&amp;fit=crop&amp;q=75&amp;w=480&amp;h=600 480w, https://images.unsplash.com/photo-1776843370483-4f793bc14739?auto=format&amp;fit=crop&amp;q=75&amp;w=800&amp;h=1000 800w, https://images.unsplash.com/photo-1776843370483-4f793bc14739?auto=format&amp;fit=crop&amp;q=75&amp;w=1200&amp;h=1500 1200w, https://images.unsplash.com/photo-1776843370483-4f793bc14739?auto=format&amp;fit=crop&amp;q=75&amp;w=1600&amp;h=2000 1600w"
+               sizes="(max-width: 700px) 50vw, 33vw" width="1200" height="1500"
+               alt="Man wearing a suede jacket, white shirt and jeans" style="object-position: 50% 25%" loading="lazy" decoding="async">
+            </div>
+            <div class="product__info">
+              <h3 class="product__name">Margalla Suede Jacket</h3>
+              <p class="product__category">Men</p>
+              <p class="product__price">PKR 29,800</p>
+            </div>
+            <a class="text-link" href="#contact" data-wa="Assalam o alaikum, I would like to know more about the Margalla Suede Jacket.">Enquire<span class="sr-only"> about the Margalla Suede Jacket on WhatsApp</span></a>
+          </article>
+        </li>
+        <li class="product reveal" data-category="women">
+          <article>
+            <div class="media product__media">
+              <img src="https://images.unsplash.com/photo-1571513722275-4b41940f54b8?auto=format&amp;fit=crop&amp;q=75&amp;w=1200&amp;h=1500"
+               srcset="https://images.unsplash.com/photo-1571513722275-4b41940f54b8?auto=format&amp;fit=crop&amp;q=75&amp;w=480&amp;h=600 480w, https://images.unsplash.com/photo-1571513722275-4b41940f54b8?auto=format&amp;fit=crop&amp;q=75&amp;w=800&amp;h=1000 800w, https://images.unsplash.com/photo-1571513722275-4b41940f54b8?auto=format&amp;fit=crop&amp;q=75&amp;w=1200&amp;h=1500 1200w, https://images.unsplash.com/photo-1571513722275-4b41940f54b8?auto=format&amp;fit=crop&amp;q=75&amp;w=1600&amp;h=2000 1600w"
+               sizes="(max-width: 700px) 50vw, 33vw" width="1200" height="1500"
+               alt="Woman wearing a white blazer" style="object-position: 50% 25%" loading="lazy" decoding="async">
+            </div>
+            <div class="product__info">
+              <h3 class="product__name">Sana Ivory Blazer</h3>
+              <p class="product__category">Women</p>
+              <p class="product__price">PKR 22,500</p>
+            </div>
+            <a class="text-link" href="#contact" data-wa="Assalam o alaikum, I would like to know more about the Sana Ivory Blazer.">Enquire<span class="sr-only"> about the Sana Ivory Blazer on WhatsApp</span></a>
+          </article>
+        </li>
+        <li class="product reveal" data-category="men">
+          <article>
+            <div class="media product__media">
+              <img src="https://images.unsplash.com/photo-1618886614638-80e3c103d31a?auto=format&amp;fit=crop&amp;q=75&amp;w=1200&amp;h=1500"
+               srcset="https://images.unsplash.com/photo-1618886614638-80e3c103d31a?auto=format&amp;fit=crop&amp;q=75&amp;w=480&amp;h=600 480w, https://images.unsplash.com/photo-1618886614638-80e3c103d31a?auto=format&amp;fit=crop&amp;q=75&amp;w=800&amp;h=1000 800w, https://images.unsplash.com/photo-1618886614638-80e3c103d31a?auto=format&amp;fit=crop&amp;q=75&amp;w=1200&amp;h=1500 1200w, https://images.unsplash.com/photo-1618886614638-80e3c103d31a?auto=format&amp;fit=crop&amp;q=75&amp;w=1600&amp;h=2000 1600w"
+               sizes="(max-width: 700px) 50vw, 33vw" width="1200" height="1500"
+               alt="Man in a black suit jacket and black trousers" style="object-position: 50% 20%" loading="lazy" decoding="async">
+            </div>
+            <div class="product__info">
+              <h3 class="product__name">Karim Black Suit</h3>
+              <p class="product__category">Men</p>
+              <p class="product__price">PKR 48,000</p>
+            </div>
+            <a class="text-link" href="#contact" data-wa="Assalam o alaikum, I would like to know more about the Karim Black Suit.">Enquire<span class="sr-only"> about the Karim Black Suit on WhatsApp</span></a>
+          </article>
+        </li>
+        <li class="product reveal" data-category="accessories">
+          <article>
+            <div class="media product__media">
+              <img src="https://images.unsplash.com/photo-1598532163257-ae3c6b2524b6?auto=format&amp;fit=crop&amp;q=75&amp;w=1200&amp;h=1500"
+               srcset="https://images.unsplash.com/photo-1598532163257-ae3c6b2524b6?auto=format&amp;fit=crop&amp;q=75&amp;w=480&amp;h=600 480w, https://images.unsplash.com/photo-1598532163257-ae3c6b2524b6?auto=format&amp;fit=crop&amp;q=75&amp;w=800&amp;h=1000 800w, https://images.unsplash.com/photo-1598532163257-ae3c6b2524b6?auto=format&amp;fit=crop&amp;q=75&amp;w=1200&amp;h=1500 1200w, https://images.unsplash.com/photo-1598532163257-ae3c6b2524b6?auto=format&amp;fit=crop&amp;q=75&amp;w=1600&amp;h=2000 1600w"
+               sizes="(max-width: 700px) 50vw, 33vw" width="1200" height="1500"
+               alt="Brown leather handbag on a white surface" style="object-position: 50% 50%" loading="lazy" decoding="async">
+            </div>
+            <div class="product__info">
+              <h3 class="product__name">Ravi Leather Handbag</h3>
+              <p class="product__category">Accessories</p>
+              <p class="product__price">PKR 18,900</p>
+            </div>
+            <a class="text-link" href="#contact" data-wa="Assalam o alaikum, I would like to know more about the Ravi Leather Handbag.">Enquire<span class="sr-only"> about the Ravi Leather Handbag on WhatsApp</span></a>
+          </article>
+        </li>
+        <li class="product reveal" data-category="shoes">
+          <article>
+            <div class="media product__media">
+              <img src="https://images.unsplash.com/photo-1777987601447-266e128de448?auto=format&amp;fit=crop&amp;q=75&amp;w=1200&amp;h=1500"
+               srcset="https://images.unsplash.com/photo-1777987601447-266e128de448?auto=format&amp;fit=crop&amp;q=75&amp;w=480&amp;h=600 480w, https://images.unsplash.com/photo-1777987601447-266e128de448?auto=format&amp;fit=crop&amp;q=75&amp;w=800&amp;h=1000 800w, https://images.unsplash.com/photo-1777987601447-266e128de448?auto=format&amp;fit=crop&amp;q=75&amp;w=1200&amp;h=1500 1200w, https://images.unsplash.com/photo-1777987601447-266e128de448?auto=format&amp;fit=crop&amp;q=75&amp;w=1600&amp;h=2000 1600w"
+               sizes="(max-width: 700px) 50vw, 33vw" width="1200" height="1500"
+               alt="Pair of brown leather loafers on a stool" style="object-position: 50% 50%" loading="lazy" decoding="async">
+            </div>
+            <div class="product__info">
+              <h3 class="product__name">Mall Road Leather Loafer</h3>
+              <p class="product__category">Shoes</p>
+              <p class="product__price">PKR 16,500</p>
+            </div>
+            <a class="text-link" href="#contact" data-wa="Assalam o alaikum, I would like to know more about the Mall Road Leather Loafer.">Enquire<span class="sr-only"> about the Mall Road Leather Loafer on WhatsApp</span></a>
+          </article>
+        </li>
+        </ul>
+        <p class="note">Prices are illustrative. OFFCUT is a demonstration brand and nothing here is on sale.</p>
+      </div>
+    </section>
+
+    <!-- Campaign -->
+    <section class="campaign" id="collections" aria-labelledby="campaign-title">
+      <div class="campaign__copy">
+        <p class="kicker kicker--rule">The featured collection</p>
+        <h2 id="campaign-title">The Winter<br><span class="accent">Edit</span> 2026</h2>
+        <p>Black on black, warm browns and one pale blazer. A short collection designed so that every piece works with the others.</p>
+        <div class="actions">
+          <a class="btn btn--accent" href="#lookbook">See how it is worn</a>
+          <a class="btn btn--light" href="#contact" data-wa="Assalam o alaikum, please share details of the Winter Edit 2026.">Ask about the Edit</a>
+        </div>
+      </div>
+      <div class="media campaign__media">
+          <img src="https://images.unsplash.com/photo-1761637322362-113b4f6c633c?auto=format&amp;fit=crop&amp;q=75&amp;w=1200&amp;h=1500"
+               srcset="https://images.unsplash.com/photo-1761637322362-113b4f6c633c?auto=format&amp;fit=crop&amp;q=75&amp;w=480&amp;h=600 480w, https://images.unsplash.com/photo-1761637322362-113b4f6c633c?auto=format&amp;fit=crop&amp;q=75&amp;w=800&amp;h=1000 800w, https://images.unsplash.com/photo-1761637322362-113b4f6c633c?auto=format&amp;fit=crop&amp;q=75&amp;w=1200&amp;h=1500 1200w, https://images.unsplash.com/photo-1761637322362-113b4f6c633c?auto=format&amp;fit=crop&amp;q=75&amp;w=1600&amp;h=2000 1600w"
+               sizes="(max-width: 900px) 100vw, 55vw" width="1200" height="1500"
+               alt="Man in an all-black outfit seated on a chair" style="object-position: 50% 30%" loading="lazy" decoding="async">
+      </div>
+    </section>
+
+    <!-- Brand story -->
+    <section class="section container story" id="story" aria-labelledby="story-title">
+      <div class="story__images reveal">
+        <div class="media story__main">
+          <img src="https://images.unsplash.com/photo-1613915617430-8ab0fd7c6baf?auto=format&amp;fit=crop&amp;q=75&amp;w=1200&amp;h=1500"
+               srcset="https://images.unsplash.com/photo-1613915617430-8ab0fd7c6baf?auto=format&amp;fit=crop&amp;q=75&amp;w=480&amp;h=600 480w, https://images.unsplash.com/photo-1613915617430-8ab0fd7c6baf?auto=format&amp;fit=crop&amp;q=75&amp;w=800&amp;h=1000 800w, https://images.unsplash.com/photo-1613915617430-8ab0fd7c6baf?auto=format&amp;fit=crop&amp;q=75&amp;w=1200&amp;h=1500 1200w, https://images.unsplash.com/photo-1613915617430-8ab0fd7c6baf?auto=format&amp;fit=crop&amp;q=75&amp;w=1600&amp;h=2000 1600w"
+               sizes="(max-width: 900px) 80vw, 40vw" width="1200" height="1500"
+               alt="Blazer and trousers worn with one hand in the pocket" style="object-position: 50% 30%" loading="lazy" decoding="async">
+        </div>
+        <div class="media story__detail">
+          <img src="https://images.unsplash.com/photo-1774702535799-4d08aec80b96?auto=format&amp;fit=crop&amp;q=75&amp;w=1200&amp;h=1200"
+               srcset="https://images.unsplash.com/photo-1774702535799-4d08aec80b96?auto=format&amp;fit=crop&amp;q=75&amp;w=480&amp;h=480 480w, https://images.unsplash.com/photo-1774702535799-4d08aec80b96?auto=format&amp;fit=crop&amp;q=75&amp;w=800&amp;h=800 800w, https://images.unsplash.com/photo-1774702535799-4d08aec80b96?auto=format&amp;fit=crop&amp;q=75&amp;w=1200&amp;h=1200 1200w, https://images.unsplash.com/photo-1774702535799-4d08aec80b96?auto=format&amp;fit=crop&amp;q=75&amp;w=1600&amp;h=1600 1600w"
+               sizes="(max-width: 900px) 45vw, 20vw" width="300" height="300"
+               alt="Close view of the zip on a brown leather handbag" style="object-position: 50% 50%" loading="lazy" decoding="async">
+        </div>
+      </div>
+      <div class="story__copy reveal">
+        <p class="kicker">Our story</p>
+        <h2 id="story-title">Named for what the cutting table leaves behind</h2>
+        <p class="lead">An offcut is the piece that falls away once a garment has been shaped. To us it is a reminder that every line is a decision.</p>
+        <p>OFFCUT is a contemporary label for men and women who would rather own fewer, better-resolved clothes. We begin with proportion, then fabric, then the small things: where a pocket sits, how a lapel rolls, what a button feels like in the hand.</p>
+        <p>The result is a wardrobe that is calm on the rail and confident on the body.</p>
+        <a class="text-link" href="#values">What we stand for</a>
+      </div>
+    </section>
+
+    <!-- Lookbook -->
+    <section class="section section--cream" id="lookbook" aria-labelledby="lookbook-title">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <p class="kicker">Editorial</p>
+            <h2 id="lookbook-title">The winter lookbook</h2>
+          </div>
+          <p class="section__intro">Five ways into the season, from the office to a late dinner.</p>
+        </div>
+        <div class="lookbook">
+        <figure class="look look--1 reveal">
+          <div class="media">
+            <img src="https://images.unsplash.com/photo-1612731486606-2614b4d74921?auto=format&amp;fit=crop&amp;q=75&amp;w=1200&amp;h=1600"
+               srcset="https://images.unsplash.com/photo-1612731486606-2614b4d74921?auto=format&amp;fit=crop&amp;q=75&amp;w=480&amp;h=640 480w, https://images.unsplash.com/photo-1612731486606-2614b4d74921?auto=format&amp;fit=crop&amp;q=75&amp;w=800&amp;h=1067 800w, https://images.unsplash.com/photo-1612731486606-2614b4d74921?auto=format&amp;fit=crop&amp;q=75&amp;w=1200&amp;h=1600 1200w, https://images.unsplash.com/photo-1612731486606-2614b4d74921?auto=format&amp;fit=crop&amp;q=75&amp;w=1600&amp;h=2133 1600w"
+               sizes="(max-width: 700px) 100vw, 45vw" width="900" height="1200"
+               alt="Woman in a black blazer and pearls against a tan wall" style="object-position: 50% 20%" loading="lazy" decoding="async">
+          </div>
+          <figcaption>The black blazer, worn with pearls</figcaption>
+        </figure>
+        <figure class="look look--2 reveal">
+          <div class="media">
+            <img src="https://images.unsplash.com/photo-1633821879282-0c4e91f96232?auto=format&amp;fit=crop&amp;q=75&amp;w=1200&amp;h=1500"
+               srcset="https://images.unsplash.com/photo-1633821879282-0c4e91f96232?auto=format&amp;fit=crop&amp;q=75&amp;w=480&amp;h=600 480w, https://images.unsplash.com/photo-1633821879282-0c4e91f96232?auto=format&amp;fit=crop&amp;q=75&amp;w=800&amp;h=1000 800w, https://images.unsplash.com/photo-1633821879282-0c4e91f96232?auto=format&amp;fit=crop&amp;q=75&amp;w=1200&amp;h=1500 1200w, https://images.unsplash.com/photo-1633821879282-0c4e91f96232?auto=format&amp;fit=crop&amp;q=75&amp;w=1600&amp;h=2000 1600w"
+               sizes="(max-width: 700px) 50vw, 33vw" width="1200" height="1500"
+               alt="Woman posing in a trench coat" style="object-position: 50% 25%" loading="lazy" decoding="async">
+          </div>
+          <figcaption>A trench for the first cold week</figcaption>
+        </figure>
+        <figure class="look look--3 reveal">
+          <div class="media">
+            <img src="https://images.unsplash.com/photo-1617114919297-3c8ddb01f599?auto=format&amp;fit=crop&amp;q=75&amp;w=1200&amp;h=1500"
+               srcset="https://images.unsplash.com/photo-1617114919297-3c8ddb01f599?auto=format&amp;fit=crop&amp;q=75&amp;w=480&amp;h=600 480w, https://images.unsplash.com/photo-1617114919297-3c8ddb01f599?auto=format&amp;fit=crop&amp;q=75&amp;w=800&amp;h=1000 800w, https://images.unsplash.com/photo-1617114919297-3c8ddb01f599?auto=format&amp;fit=crop&amp;q=75&amp;w=1200&amp;h=1500 1200w, https://images.unsplash.com/photo-1617114919297-3c8ddb01f599?auto=format&amp;fit=crop&amp;q=75&amp;w=1600&amp;h=2000 1600w"
+               sizes="(max-width: 700px) 50vw, 33vw" width="1200" height="1500"
+               alt="Man in a tan jacket and jeans leaning on a stone wall" style="object-position: 50% 25%" loading="lazy" decoding="async">
+          </div>
+          <figcaption>Tan jacket, washed denim</figcaption>
+        </figure>
+        <figure class="look look--4 reveal">
+          <div class="media">
+            <img src="https://images.unsplash.com/photo-1528120369764-0423708119ae?auto=format&amp;fit=crop&amp;q=75&amp;w=1200&amp;h=800"
+               srcset="https://images.unsplash.com/photo-1528120369764-0423708119ae?auto=format&amp;fit=crop&amp;q=75&amp;w=480&amp;h=320 480w, https://images.unsplash.com/photo-1528120369764-0423708119ae?auto=format&amp;fit=crop&amp;q=75&amp;w=800&amp;h=533 800w, https://images.unsplash.com/photo-1528120369764-0423708119ae?auto=format&amp;fit=crop&amp;q=75&amp;w=1200&amp;h=800 1200w, https://images.unsplash.com/photo-1528120369764-0423708119ae?auto=format&amp;fit=crop&amp;q=75&amp;w=1600&amp;h=1067 1600w"
+               sizes="(max-width: 700px) 100vw, 45vw" width="900" height="600"
+               alt="Two women in coats standing near a wall" style="object-position: 50% 40%" loading="lazy" decoding="async">
+          </div>
+          <figcaption>Two coats, one wall</figcaption>
+        </figure>
+        <figure class="look look--5 reveal">
+          <div class="media">
+            <img src="https://images.unsplash.com/photo-1618001789159-ffffe6f96ef2?auto=format&amp;fit=crop&amp;q=75&amp;w=1200&amp;h=1600"
+               srcset="https://images.unsplash.com/photo-1618001789159-ffffe6f96ef2?auto=format&amp;fit=crop&amp;q=75&amp;w=480&amp;h=640 480w, https://images.unsplash.com/photo-1618001789159-ffffe6f96ef2?auto=format&amp;fit=crop&amp;q=75&amp;w=800&amp;h=1067 800w, https://images.unsplash.com/photo-1618001789159-ffffe6f96ef2?auto=format&amp;fit=crop&amp;q=75&amp;w=1200&amp;h=1600 1200w, https://images.unsplash.com/photo-1618001789159-ffffe6f96ef2?auto=format&amp;fit=crop&amp;q=75&amp;w=1600&amp;h=2133 1600w"
+               sizes="(max-width: 700px) 50vw, 33vw" width="900" height="1200"
+               alt="Man in a white shirt, black trousers and suspenders outdoors" style="object-position: 50% 20%" loading="lazy" decoding="async">
+          </div>
+          <figcaption>White shirt, black trouser</figcaption>
+        </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Values -->
+    <section class="section container" id="values" aria-labelledby="values-title">
+      <h2 class="values__title" id="values-title">What we hold ourselves to</h2>
+      <ul class="values">
+        <li class="reveal"><h3>Thoughtful design</h3><p>Each piece has to earn its place beside the others before it joins a collection.</p></li>
+        <li class="reveal"><h3>Quality craftsmanship</h3><p>We design for clean seams, secure fastenings and fabrics that hold their shape.</p></li>
+        <li class="reveal"><h3>Timeless style</h3><p>Restrained colour and settled proportions, so this winter still works next winter.</p></li>
+        <li class="reveal"><h3>Attention to detail</h3><p>Pocket placement, lining, stitch and button are chosen, never left to default.</p></li>
+      </ul>
+    </section>
+
+    <!-- Contact and newsletter -->
+    <section class="section section--cream" id="contact" aria-labelledby="contact-title">
+      <div class="container contact">
+        <div class="contact__talk">
+          <h2 id="contact-title">Talk to us</h2>
+          <p>Questions about fit, fabric or a particular piece? Send us a message.</p>
+          <div class="actions">
+            <a class="btn btn--solid" href="#contact" data-wa="Assalam o alaikum, I have a question about OFFCUT.">
+              <img src="assets/icons/whatsapp.svg" alt="" width="18" height="18">Chat on WhatsApp
+            </a>
+            <a class="btn btn--outline" href="https://www.instagram.com/" data-social="instagram" target="_blank" rel="noopener noreferrer">
+              <img src="assets/icons/instagram.svg" alt="" width="18" height="18">Instagram
+            </a>
+          </div>
+        </div>
+        <form class="newsletter" id="newsletter" novalidate>
+          <h3>Letters from the studio</h3>
+          <p id="newsletter-note">New collections and lookbooks. This form is a front-end demo: your address is checked but not sent or stored.</p>
+          <label for="email">Email address</label>
+          <div class="newsletter__row">
+            <input type="email" id="email" name="email" autocomplete="email" placeholder="you@example.com" aria-describedby="newsletter-note form-message" required>
+            <button class="btn btn--solid" type="submit">Check email</button>
+          </div>
+          <p class="form-message" id="form-message" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <p class="footer__line">Contemporary clothing for men and women.</p>
+        </div>
+        <nav aria-label="Footer">
+          <h2>Explore</h2>
+          <ul class="footer__nav">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#new-arrivals" data-filter-link="men">Men</a></li>
+            <li><a href="#new-arrivals" data-filter-link="women">Women</a></li>
+            <li><a href="#collections">Collections</a></li>
+            <li><a href="#story">Our Story</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2>Contact</h2>
+          <ul>
+            <li>hello@offcut.example</li>
+            <li>+92 000 0000000</li>
+            <li>Studio address, Lahore, Pakistan</li>
+          </ul>
+        </div>
+        <div>
+          <h2>Follow</h2>
+          <ul>
+            <li><a href="https://www.instagram.com/" data-social="instagram" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+            <li><a href="https://www.facebook.com/" data-social="facebook" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+            <li><a href="https://www.pinterest.com/" data-social="pinterest" target="_blank" rel="noopener noreferrer">Pinterest</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer__wordmark" aria-hidden="true">OFFCUT</p>
+      <p class="footer__legal">&copy; <span id="year">2026</span> OFFCUT. A fictional brand created as a portfolio demonstration. Photography from Unsplash.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
